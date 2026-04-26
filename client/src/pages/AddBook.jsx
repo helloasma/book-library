@@ -28,6 +28,7 @@ function AddBook() {
     }
   }
 
+  {/* AddBook form — Lab 12 update */}
   return (
     <div className="add-book">
       <h1>Add a New Book</h1>
